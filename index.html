@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart Form</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/script.js"></script>
+</head>
+<body>
+    <!-- NAVBAR -->
+    <div class="header">
+        <div class="logo">
+            <img src="img/" alt="Superior Projects logo in blue and yellow.">
+        </div>
+    </div>
+
+    <!-- ORDER INTRO -->
+    <div class="order">
+        <div class="name">
+            <div class="title">
+                <h1>Merch Order</h1>
+            </div>
+            <div class="user-name">
+                <label for="person_name">Your Name:</label>
+			    <input id="person_name" type="text" name="person_name" placeholder="Enter here...">
+            </div>
+        </div>
+
+        <section class="top">
+            <div class="summary" id="summary-top">
+                <h2>Limit: <strong>$200</strong></h2>
+                <div class="total">
+                    <h2>Your Balance: $125</h2>
+                    <h2>Your Total: <span id="total-top">$0</span></h2>
+                </div>
+            </div>
+
+            <dib class="submit-btn">
+                <h2><a href="">Submit</a></h2>
+            </dib>
+        </section>
+    </div>
+
+    <!-- ORDER PRODUCTS -->
+    <div class="products-content">
+        <div class="filters">
+            <h3>Product</h3>
+            <div class="category">
+                <h3>Color/Design</h3>
+                <h3>Size</h3>
+                <h3>Quantity</h3>
+            </div>
+            <h3>Price</h3>
+        </div>
+        <hr>
+
+        <div class="product-row">
+            <div class="product-left">
+                <div class="product-img"></div>
+                <div><h3>Men's Dress Shirt</h3></div>
+            </div>
+
+            <div class="controls">
+                <select>
+                <option>Silver</option>
+                <option>Navy</option>
+                </select>
+
+                <select>
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+                </select>
+
+                <input type="number" class="qty" value="1" min="1" />
+            </div>
+
+            <div class="price-area">
+                <span class="price" data-price="60">$60</span>
+                <input type="checkbox" class="check" />
+            </div>
+            </div>
+        </div>
+    </div>
+    
+</body>
+</html>
